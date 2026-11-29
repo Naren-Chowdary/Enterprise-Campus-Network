@@ -12,6 +12,4 @@ Live Packet Tracer checks confirmed the campus router settings, OSPF adjacency, 
 - [Test results and rerun procedure](documentation/Test-Results.md)
 - [Simulation availability](simulation/README.md)
 
-## Contributors
-
 
