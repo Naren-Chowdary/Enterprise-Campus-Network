@@ -14,7 +14,4 @@ Live Packet Tracer checks confirmed the campus router settings, OSPF adjacency, 
 
 ## Contributors
 
-- Thammineni Naren Chowdary
-- Jahnavi Shree
 
-Course project for Computer Communications and Networks (BECE411L), School of Electronics Engineering.
