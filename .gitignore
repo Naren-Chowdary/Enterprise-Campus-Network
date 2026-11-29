@@ -1,0 +1,5 @@
+# Private originals and unreviewed project files
+/private-review/
+*.pkt
+*.pka
+CHAMP_CCN_REPORT.pdf
